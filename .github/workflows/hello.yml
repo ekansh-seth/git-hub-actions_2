@@ -1,0 +1,22 @@
+
+# Workflow
+# Should have a name
+name: Hello
+
+# on tells when the workflow should run
+on:
+  workflow_dispatch:
+
+# jobs tells what the workflow should do
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    # Create ephernal container with ubantu running
+
+    # Steps should be inside the job
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello world"
+
+
+
